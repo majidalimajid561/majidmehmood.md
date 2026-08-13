@@ -66,7 +66,7 @@ Learn → Understand → Build → Analyze → Improve
 
 <p>
   <strong>Portfolio:</strong>
-  <a href="https://sites.google.com/d/1zPEPoPFH7NtJ4KDIzd7_x6AV3jobk_ri/p/1OZuCjViBEKfFZ-F0ANp7GcPdD1PwE7O8/edit">
+  <a href="https://sites.google.com/view/majids-porfolio/home">
     <img 
       src="https://api.iconify.design/mdi/web.svg?color=%234285F4"
       width="25"
